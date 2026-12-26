@@ -1,0 +1,18 @@
+# Segredos e ambiente
+.env
+.env.*
+!.env.example
+
+# Dependências e builds (versões futuras)
+node_modules/
+dist/
+build/
+.next/
+.wrangler/
+
+# Sistema e editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
