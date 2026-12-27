@@ -1,0 +1,10 @@
+name = "ze-sites-pro"
+main = "worker.js"
+compatibility_date = "2026-12-26"
+workers_dev = true
+account_id = "b078170f5334d1563f89bc280a2419b1"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "ze-sites-pro-db"
+database_id = "7feaf6c9-779c-45c2-961c-5fb6c0d50aca"
