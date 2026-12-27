@@ -5,6 +5,8 @@ Plataforma brasileira para criar sites e aplicativos profissionais para negócio
 🌐 **Use agora:** https://zeudrispk-boop.github.io/ze-sites-pro/
 💬 **Atendimento no WhatsApp:** https://wa.me/5533997112701
 
+🚀 **Publicação individual:** cada cliente pode publicar seu site com endereço público próprio no formato `/s/nomedonegocio`, servido por um Cloudflare Worker (`worker.js`) com cadastro, login e edição sem perder o link.
+
 ## Como usar
 
 1. Abra a plataforma e descreva o site ou aplicativo que você quer (ex.: "pizzaria com cardápio e pedido no WhatsApp").
