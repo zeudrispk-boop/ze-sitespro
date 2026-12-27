@@ -1,6 +1,6 @@
 # ze.sitespro — Criador de Sites e Apps
 
-Plataforma brasileira para criar sites e aplicativos profissionais para negócios locais, direto do celular ou do computador. Você descreve o seu negócio, a **Pixie** (nossa mascote) monta uma prévia cinematográfica em segundos, você edita os textos tocando neles e baixa o site pronto em um arquivo HTML.
+Plataforma brasileira para criar sites e aplicativos profissionais para negócios locais, direto do celular ou do computador. No estúdio de chat, você conversa com a **Pixie** (nossa mascote), descreve o seu negócio e ela monta uma prévia cinematográfica em segundos no painel ao lado — e aceita ajustes por texto (cor, nome, estilo, aplicativo), você edita os textos tocando neles e baixa o site pronto em um arquivo HTML.
 
 🌐 **Use agora:** https://zeudrispk-boop.github.io/ze-sites-pro/
 💬 **Atendimento no WhatsApp:** https://wa.me/5533997112701
