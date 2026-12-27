@@ -482,7 +482,7 @@ section[id],main[id],.gen-hero[id],.gen-sec[id],.gen-final[id],.gen-app [id]{scr
           <a class="btn btn-gold" href="#criar">Começar a criar
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
           </a>
-          <a class="btn btn-ghost" href="#dominio">Publicar com domínio próprio</a>
+          <a class="btn btn-ghost" href="/app">Publicar meu site grátis</a>
         </div>
         <div class="hero-points">
           <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Site ou aplicativo</span>
@@ -657,24 +657,24 @@ section[id],main[id],.gen-hero[id],.gen-sec[id],.gen-final[id],.gen-app [id]{scr
           </button>
         </div>
         <div class="spacer"></div>
-        <button class="btn btn-ghost btn-sm" type="button" id="shareBtn" title="Compartilha só um texto avisando que a prévia ainda não está publicada. Não gera link do site.">
+        <a class="btn btn-ghost btn-sm" id="shareBtn" href="/app" title="Cadastre-se grátis, publique seu site e receba seu link público para compartilhar.">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="12" r="3"/><circle cx="18" cy="5" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 10.6l6.8-4.2M8.6 13.4l6.8 4.2"/></svg>
-          Compartilhar aviso
-        </button>
+          Publicar e compartilhar
+        </a>
         <button class="btn btn-teal btn-sm" type="button" id="downloadBtn">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11m0 0l-4-4m4 4l4-4"/><path d="M4 17v2a1 1 0 001 1h14a1 1 0 001-1v-2"/></svg>
           Baixar meu site
         </button>
-        <button class="btn btn-gold btn-sm" type="button" id="publishBtn">
+        <a class="btn btn-gold btn-sm" id="publishBtn" href="/app">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.7 3.8 9S14.5 18.4 12 21c-2.5-2.6-3.8-5.7-3.8-9S9.5 5.6 12 3z"/></svg>
-          Publicar com domínio próprio
-        </button>
+          Publicar meu site grátis
+        </a>
         <button class="btn btn-ghost btn-sm" type="button" id="againBtn">Criar outro</button>
       </div>
 
       <div class="publish-status" role="status">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16.5h.01"/></svg>
-        <span><strong>Status: ainda não publicado.</strong> O que você está vendo é uma prévia de demonstração neste aparelho — ela não tem endereço público e ninguém consegue abrir por link. Para colocar no ar, baixe o arquivo do site ou publique com domínio próprio (pagamento via Pix, após confirmação).</span>
+        <span><strong>Status: prévia neste aparelho.</strong> Para colocar no ar com seu link público próprio, toque em <strong>Publicar meu site grátis</strong> e crie sua conta — você recebe um endereço seu para compartilhar. Domínio próprio continua disponível via Pix.</span>
       </div>
 
       <div class="preview-hint">
@@ -1535,23 +1535,6 @@ $("#waEdit").addEventListener("input",function(){
 $("#againBtn").addEventListener("click",function(){
   $("#criar").scrollIntoView({behavior:reduced?"auto":"smooth"});
   setTimeout(function(){$("#desc").focus()},reduced?0:600);
-});
-$("#publishBtn").addEventListener("click",function(){
-  $("#dominio").scrollIntoView({behavior:reduced?"auto":"smooth"});
-  setTimeout(function(){$("#domainInput").focus()},reduced?0:650);
-});
-$("#shareBtn").addEventListener("click",function(){
-  readFieldsFromPreview();
-  /* Não existe publicação real nesta versão: compartilhar é só um texto
-     de aviso. Nunca montar endereço a partir do domínio digitado. */
-  var text="Montei a prévia "+(state.type==="app"?"do aplicativo":"do site")+" da "+state.name+" com a ze.sitespro! "
-    +"Ela ainda não está publicada — por enquanto é só uma demonstração, sem link público. "
-    +"Quer um site profissional pro seu negócio também? Fala com a ze.sitespro no WhatsApp: https://wa.me/"+ZE_WA;
-  if(navigator.share){
-    navigator.share({title:state.name+" — prévia ainda não publicada",text:text}).catch(function(){});
-  }else{
-    copyText(text,"Aviso copiado. Ele deixa claro que o site ainda não está publicado — nenhum link do site foi gerado.");
-  }
 });
 
 /* ---------- baixar o site (HTML completo) ---------- */

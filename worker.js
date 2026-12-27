@@ -145,7 +145,7 @@ export default {
     if(!db)return json({error:"Banco D1 (binding DB) não configurado."},500);
     await ensureSchema(db);
     try{
-      if(path==="/"&&req.method==="GET")return html(landing());
+      if(path==="/"&&req.method==="GET"){if(env.ASSETS)return env.ASSETS.fetch(req);return html(landing());}
       if(path==="/app"&&req.method==="GET")return html(appPage());
       if(path.startsWith("/s/")&&req.method==="GET"){
         const slug=decodeURIComponent(path.slice(3)).toLowerCase();
